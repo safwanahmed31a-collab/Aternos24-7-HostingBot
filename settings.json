@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "ItsSnowieeSmp.aternos.me:",
+    "ip": "ItsSnowieeSmp.aternos.me",
     "port": 53936,
     "version": "",
     "try-creative": false
