@@ -9,7 +9,7 @@
     "ip": "ItsSnowieeSmp.aternos.me",
     "port": 53936,
     "version": "",
-    "try-creative": false
+    "try-creative": true
   },
   "position": {
     "enabled": true,
@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "chalol78"
+      "password": "ItsSnowiee"
     },
     "anti-afk": {
       "enabled": true,
